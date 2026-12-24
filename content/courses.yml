@@ -1,0 +1,12 @@
+# 按清单顺序展示。art 可选 data（统计图）、psychology（侧影）、language（书本与对话）。
+- title: "数据科学与 R 语言"
+  audience: "全校本科生（通识教育课程）"
+  art: data
+
+- title: "心理学与 R 语言统计"
+  audience: "心理学院研究生"
+  art: psychology
+
+- title: "语言研究中的统计学"
+  audience: "文学院研究生"
+  art: language

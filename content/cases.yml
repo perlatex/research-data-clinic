@@ -1,0 +1,33 @@
+# 列表顺序即案例编号。问题用两行表示，也可只写一行。
+# art 选用内置插画 1–4，也可用独立图片 cover: "assets/xxx.webp"。
+- title: "论文复现"
+  question:
+    - "如何用 R 复现论文中的"
+    - "统计表和交互效应图？"
+  video: "videos/replication.mp4"
+  duration: "01:50"
+  art: 1
+
+- title: "贝叶斯统计"
+  question:
+    - "百米快了 0.04 秒，"
+    - "甜菜根汁真的有效吗？"
+  video: "videos/bayesian.mp4"
+  duration: "01:49"
+  art: 2
+
+- title: "因果推断"
+  question:
+    - "90 分钟的赛前辅导，"
+    - "能让通过率提高多少？"
+  video: "videos/causal-inference.mp4"
+  duration: "05:39"
+  art: 3
+
+- title: "新一代写作系统"
+  question:
+    - "用 Quarto 写论文时，"
+    - "如何自动更新参考文献？"
+  video: "videos/quarto-writing.mp4"
+  duration: "02:47"
+  art: 4

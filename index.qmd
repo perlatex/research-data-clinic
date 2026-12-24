@@ -1,0 +1,109 @@
+---
+pagetitle: "科研数据会诊室"
+description: "四川师范大学图书馆为全校师生提供科研数据分析与统计建模支持。了解教学工作和学科服务，观看往期讲座与培训案例，联系老师咨询或洽谈合作。"
+listing:
+  - id: courses
+    contents: content/courses.yml
+    template: templates/courses.ejs.md
+    sort: false
+    page-size: 1000
+  - id: lectures
+    contents: content/lectures.yml
+    template: templates/lectures.ejs.md
+    sort: false
+    page-size: 1000
+  - id: examples
+    contents: content/cases.yml
+    template: templates/cases.ejs.md
+    sort: false
+    page-size: 1000
+---
+
+<main>
+
+::::: {#home .hero}
+:::: {.wrap .hero-content}
+::: {.hero-copy}
+
+<div class="eyebrow" lang="en">Research Data Clinic</div>
+
+# 科研数据会诊室 {#headline}
+
+“科研数据会诊室”是图书馆面向全校师生<br class="narrow-break">推出的<br class="break">科研数据分析与统计建模支持服务。
+
+{{< include templates/_hero-actions.md >}}
+
+:::
+
+```{=html}
+<img class="book" src="assets/book.webp" fetchpriority="high" width="1706" height="922" alt="摊开的书页上，散点与统计曲线起伏如山峦">
+```
+
+::::
+:::::
+
+{{< include templates/_workflow.md >}}
+
+:::: {#teaching .wrap .teaching}
+
+## 教学工作 {#teaching-heading}
+
+::: {#courses}
+:::
+::::
+
+:::: {#services .wrap .services}
+::: {.description}
+
+## 学科服务 {#service-title}
+
+围绕论文写作、课题研究和学位论文中的真实数据问题，依托 [R / Stan]{.model-tools} 建模语言与 AI 协作，为教师、研究生及科研团队提供数据分析、统计建模、结果解释与图表表达等支持。
+
+:::
+
+::: {#lectures}
+:::
+::::
+
+:::: {#cases .wrap .cases}
+
+## 培训案例 {#case-heading}
+
+::: {#examples}
+:::
+::::
+
+</main>
+
+<footer id="contact">
+
+:::::: {.wrap}
+::::: {.contact-inner}
+:::: {.contact-message}
+
+## 咨询和合作 {#contact-title}
+
+咨询时，请简要说明研究问题、数据类型和遇到的困难。<br>如有课程、讲座或课题合作意向，欢迎联系王老师。
+
+::::
+
+:::: {.contact-info role="group" aria-label="联系方式"}
+::: {.person}
+
+**王老师**[QQ [38552109]{#qq}]{.qq}
+
+:::
+
+{{< include templates/_copy.md >}}
+
+::::
+:::::
+
+::: {.bottom}
+
+[四川师范大学图书馆·学科服务]{.credit} [返回顶部](#home)
+
+:::
+::::::
+
+</footer>

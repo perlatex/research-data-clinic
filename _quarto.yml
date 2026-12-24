@@ -1,0 +1,27 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+  resources:
+    - assets/
+    - videos/
+    - clinic.js
+
+website:
+  title: "四川师范大学图书馆"
+  search: false
+
+lang: zh-Hans
+format:
+  html:
+    theme: none
+    css: styles.css
+    toc: false
+    section-divs: false
+    title-block-style: none
+    anchor-sections: false
+    smooth-scroll: false
+    include-in-header: templates/head.html
+    include-before-body: templates/header.html
+    include-after-body: templates/player.html

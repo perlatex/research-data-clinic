@@ -1,0 +1,17 @@
+# Quarto
+/_site/
+/.quarto/
+**/*.quarto_ipynb
+/.quarto-cache/
+
+# RStudio and local environment
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+.Renviron
+.env
+
+# macOS
+.DS_Store
+._*

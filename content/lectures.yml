@@ -1,0 +1,13 @@
+# 按此处顺序显示。第一条同时用于首屏按钮和右侧海报封面。
+# duration 请保留引号。
+- title: "系列讲座回顾"
+  video: "videos/highlights.mp4"
+  duration: "01:30"
+
+- title: "从统计悖论到因果推断"
+  video: "videos/simpson.mp4"
+  duration: "04:04"
+
+- title: "从生成到推断"
+  video: "videos/parameter-recovery.mp4"
+  duration: "02:49"
