@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh-Hans" xml:lang="zh-Hans"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="description" content="四川师范大学图书馆为全校师生提供科研数据分析与统计建模支持。了解教学工作和学科服务，观看往期讲座与培训案例，联系老师咨询或洽谈合作。">
+
+<title>科研数据会诊室 – 四川师范大学图书馆</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+<script src="site_libs/quarto-listing/list.min.js"></script>
+<script src="site_libs/quarto-listing/quarto-listing.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-html/tabby.min.js"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/light-border.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-html-640605f58ae58ee79329c070719e555b.min.css" rel="stylesheet" append-hash="true" data-mode="light">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script>
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-courses .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-title','listing-audience','listing-art',{ data: ['index'] },{ data: ['categories'] }],
+      
+      searchColumns: ["listing-title","listing-audience","listing-art"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-courses'] = new List('listing-courses', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-lectures .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-title','listing-video','listing-duration',{ data: ['index'] },{ data: ['categories'] }],
+      
+      searchColumns: ["listing-title","listing-video","listing-duration"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-lectures'] = new List('listing-lectures', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-examples .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-title','listing-question','listing-video','listing-duration','listing-art',{ data: ['index'] },{ data: ['categories'] }],
+      
+      searchColumns: ["listing-title","listing-question","listing-video","listing-duration","listing-art"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-examples'] = new List('listing-examples', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  </script>
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="preload" href="assets/head.woff" as="font" type="font/woff" crossorigin="">
+<script>if(new URLSearchParams(location.search).has('embed')) document.documentElement.classList.add('embedded');</script>
+<script defer="" src="clinic.js"></script>
+
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+ <symbol id="i-library" viewbox="0 0 24 24"><path d="m2 8 10-5 10 5v1H2zM5 12v6m5-6v6m4-6v6m5-6v6M3 21h18"></path></symbol>
+ <symbol id="i-contact" viewbox="0 0 24 24"><path d="M5.7 16.9C3.4 15.5 2 13.3 2 10.7 2 6.5 6.4 3 11.5 3s9.4 3.5 9.4 7.7-4.2 7.7-9.4 7.7c-.9 0-1.8-.1-2.7-.3l-5 2.6z"></path><g stroke-width="2.6"><path d="M7.5 10.8h.01m4 0h.01m4 0h.01"></path></g></symbol>
+ <symbol id="i-play" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9.4"></circle><path d="M10 7.9v8.2l6.6-4.1z" fill="currentColor" stroke="none"></path></symbol>
+ <symbol id="i-tri" viewbox="0 0 24 24"><path d="M6.3 4.5v15L19 12Z" fill="currentColor" stroke="currentColor" stroke-width="2.5"></path></symbol>
+ <symbol id="i-copy" viewbox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"></rect><path d="M5 16H4a1.5 1.5 0 0 1-1-1.5v-10A1.5 1.5 0 0 1 4.5 3h10A1.5 1.5 0 0 1 16 4.5V5"></path></symbol>
+ <symbol id="i-check" viewbox="0 0 24 24"><path d="M4 12l5 5 11-11"></path></symbol>
+ <symbol id="i-close" viewbox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"></path></symbol>
+ <symbol id="i-menu" viewbox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"></path></symbol>
+</svg>
+<a class="skip" href="#headline">跳至正文</a>
+<header class="header">
+ <div class="wrap head-inner">
+   <a class="logo" href="https://lib.sicnu.edu.cn/" title="四川师范大学图书馆主页" target="_blank" rel="noopener"><img src="assets/library.png" alt="四川师范大学图书馆" width="367" height="53"></a>
+   <button type="button" id="menu" aria-label="展开导航" aria-controls="nav" aria-expanded="false"><svg class="icon"><use href="#i-menu"></use></svg></button>
+   <nav id="nav" aria-label="页面导航">
+    <a href="#home" aria-current="location">服务概览</a>
+    <a href="#teaching">教学工作</a>
+    <a href="#services">学科服务</a>
+    <a href="#cases">培训案例</a>
+    <a href="#contact">咨询和合作</a>
+    <a class="lib-link" href="https://lib.sicnu.edu.cn/" target="_blank" rel="noopener"><svg class="icon"><use href="#i-library"></use></svg>图书馆主页</a>
+   </nav>
+ </div>
+</header>
+
+
+
+
+<main><header id="title-block-header" class="quarto-title-block"></header>
+<div id="home" class="hero">
+<div class="wrap hero-content">
+<div class="hero-copy">
+<div class="eyebrow" lang="en">
+Research Data Clinic
+</div>
+<h1 id="headline">科研数据会诊室</h1>
+<p>“科研数据会诊室”是图书馆面向全校师生<br class="narrow-break">推出的<br class="break">科研数据分析与统计建模支持服务。</p>
+<div class="hero-actions">
+      <a href="#contact" class="btn primary"><svg class="icon"><use href="#i-contact"></use></svg>咨询和合作</a>
+      <a class="btn secondary" href="#services" data-featured="" aria-haspopup="dialog"><svg class="icon"><use href="#i-play"></use></svg>往期讲座</a>
+     </div>
+</div>
+<img class="book" src="assets/book.webp" fetchpriority="high" width="1706" height="922" alt="摊开的书页上，散点与统计曲线起伏如山峦">
+</div>
+</div>
+<figure class="workflow" aria-label="科研数据会诊室工作流程">
+  <div class="wrap">
+    <img src="assets/workflow.svg" alt="科学问题 → 数学原理 → 代码验证 → 可信交付。明确研究对象与问题，将研究假设写成模型，用 R 与 Stan 检验模型，提供代码与可复现报告。">
+  </div>
+ </figure>
+<div id="teaching" class="wrap teaching">
+<h2 id="teaching-heading">教学工作</h2>
+<div id="listing-courses" class="quarto-listing quarto-listing-container-custom">
+<ul class="course-grid">
+  
+  <li class="course">
+    <div class="subject subject-data" aria-hidden="true"></div>
+    <div class="course-info">
+      <h3>数据科学与 R 语言</h3>
+      <p>全校本科生（通识教育课程）</p>
+    </div>
+  </li>
+  
+  <li class="course">
+    <div class="subject subject-psychology" aria-hidden="true"></div>
+    <div class="course-info">
+      <h3>心理学与 R 语言统计</h3>
+      <p>心理学院研究生</p>
+    </div>
+  </li>
+  
+  <li class="course">
+    <div class="subject subject-language" aria-hidden="true"></div>
+    <div class="course-info">
+      <h3>语言研究中的统计学</h3>
+      <p>文学院研究生</p>
+    </div>
+  </li>
+  
+</ul>
+<div class="listing-no-matching d-none">无匹配项</div>
+</div>
+</div>
+<div id="services" class="wrap services">
+<section id="service-title" class="description">
+<h2>学科服务</h2>
+<p>围绕论文写作、课题研究和学位论文中的真实数据问题，依托 <span class="model-tools">R / Stan</span> 建模语言与 AI 协作，为教师、研究生及科研团队提供数据分析、统计建模、结果解释与图表表达等支持。</p>
+</section>
+<div id="listing-lectures" class="quarto-listing quarto-listing-container-custom">
+
+<div class="lecture-list" aria-label="往期讲座">
+  <h3>往期讲座</h3>
+  
+  <a data-kind="lecture" data-name="系列讲座回顾" aria-haspopup="dialog" href="videos/highlights.mp4">
+    <svg class="icon" aria-hidden="true"><use href="#i-play"></use></svg>
+    <span>系列讲座回顾</span><span class="time">01:30</span>
+  </a>
+  
+  <a data-kind="lecture" data-name="从统计悖论到因果推断" aria-haspopup="dialog" href="videos/simpson.mp4">
+    <svg class="icon" aria-hidden="true"><use href="#i-play"></use></svg>
+    <span>从统计悖论到因果推断</span><span class="time">04:04</span>
+  </a>
+  
+  <a data-kind="lecture" data-name="从生成到推断" aria-haspopup="dialog" href="videos/parameter-recovery.mp4">
+    <svg class="icon" aria-hidden="true"><use href="#i-play"></use></svg>
+    <span>从生成到推断</span><span class="time">02:49</span>
+  </a>
+  
+</div>
+<a data-featured="" aria-haspopup="dialog" href="videos/highlights.mp4" class="feature" aria-label="播放系列讲座回顾">
+  <div class="posters" aria-hidden="true">
+    <img loading="lazy" alt="" src="assets/lecture1.webp"><img loading="lazy" alt="" src="assets/lecture2.webp"><img loading="lazy" alt="" src="assets/lecture3.webp"><img loading="lazy" alt="" src="assets/lecture4.webp"><img loading="lazy" alt="" src="assets/lecture5.webp">
+  </div>
+  <span class="big-play"><svg class="icon" aria-hidden="true"><use href="#i-tri"></use></svg></span>
+  <span class="film-line"><strong>系列讲座回顾</strong><span class="time">01:30</span></span>
+</a>
+
+<div class="listing-no-matching d-none">无匹配项</div>
+</div>
+</div>
+<div id="cases" class="wrap cases">
+<h2 id="case-heading">培训案例</h2>
+<div id="listing-examples" class="quarto-listing quarto-listing-container-custom">
+<div class="cards">
+  
+  <a class="case c1" data-kind="case" data-name="论文复现" aria-haspopup="dialog" href="videos/replication.mp4">
+    <div class="case-copy">
+      <span class="number">案例 1</span>
+      <h3>论文复现</h3>
+      <p>如何用 R 复现论文中的<br>统计表和交互效应图？</p>
+      <span class="watch"><svg class="icon" aria-hidden="true"><use href="#i-play"></use></svg>观看案例 <span class="time">01:50</span></span>
+    </div>
+    
+    <div class="illustration" aria-hidden="true"></div>
+    
+  </a>
+  
+  <a class="case c2" data-kind="case" data-name="贝叶斯统计" aria-haspopup="dialog" href="videos/bayesian.mp4">
+    <div class="case-copy">
+      <span class="number">案例 2</span>
+      <h3>贝叶斯统计</h3>
+      <p>百米快了 0.04 秒，<br>甜菜根汁真的有效吗？</p>
+      <span class="watch"><svg class="icon" aria-hidden="true"><use href="#i-play"></use></svg>观看案例 <span class="time">01:49</span></span>
+    </div>
+    
+    <div class="illustration" aria-hidden="true"></div>
+    
+  </a>
+  
+  <a class="case c3" data-kind="case" data-name="因果推断" aria-haspopup="dialog" href="videos/causal-inference.mp4">
+    <div class="case-copy">
+      <span class="number">案例 3</span>
+      <h3>因果推断</h3>
+      <p>90 分钟的赛前辅导，<br>能让通过率提高多少？</p>
+      <span class="watch"><svg class="icon" aria-hidden="true"><use href="#i-play"></use></svg>观看案例 <span class="time">05:39</span></span>
+    </div>
+    
+    <div class="illustration" aria-hidden="true"></div>
+    
+  </a>
+  
+  <a class="case c4" data-kind="case" data-name="新一代写作系统" aria-haspopup="dialog" href="videos/quarto-writing.mp4">
+    <div class="case-copy">
+      <span class="number">案例 4</span>
+      <h3>新一代写作系统</h3>
+      <p>用 Quarto 写论文时，<br>如何自动更新参考文献？</p>
+      <span class="watch"><svg class="icon" aria-hidden="true"><use href="#i-play"></use></svg>观看案例 <span class="time">02:47</span></span>
+    </div>
+    
+    <div class="illustration" aria-hidden="true"></div>
+    
+  </a>
+  
+</div>
+<div class="listing-no-matching d-none">无匹配项</div>
+</div>
+</div>
+</main>
+<footer id="contact">
+<div class="wrap">
+<div class="contact-inner">
+<section id="contact-title" class="contact-message">
+<h2>咨询和合作</h2>
+<p>咨询时，请简要说明研究问题、数据类型和遇到的困难。<br>如有课程、讲座或课题合作意向，欢迎联系王老师。</p>
+</section>
+<div class="contact-info" role="group" aria-label="联系方式">
+<div class="person">
+<p><strong>王老师</strong><span class="qq">QQ <span id="qq">38552109</span></span></p>
+</div>
+<button type="button" class="btn copy"><svg class="icon"><use href="#i-copy"></use></svg><span>复制 QQ 号</span></button>
+    <span class="feedback" role="status"></span>
+</div>
+</div>
+<div class="bottom">
+<p><span class="credit">四川师范大学图书馆·学科服务</span> <a href="#home">返回顶部</a></p>
+</div>
+</div>
+</footer>
+
+
+
+<dialog id="player" aria-labelledby="movieTitle">
+ <div class="dialog-top"><h2 id="movieTitle">往期讲座</h2><button aria-label="关闭视频" type="button" class="close"><svg class="icon"><use href="#i-close"></use></svg></button></div>
+ <div class="screen">
+  <video controls="" playsinline="" preload="none" aria-labelledby="movieTitle"></video>
+  <div class="video-error" hidden="">视频暂时无法播放。<a href="#services" target="_blank" rel="noopener">单独打开视频</a></div>
+ </div>
+ <div class="dialog-bottom"><div class="playlist" aria-label="选择视频"></div></div>
+</dialog>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const tabsets =  window.document.querySelectorAll(".panel-tabset-tabby")
+    tabsets.forEach(function(tabset) {
+      const tabby = new Tabby('#' + tabset.id);
+    });
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "已复制");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "已复制");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'light-border',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+
+
+
+
+</body></html>
