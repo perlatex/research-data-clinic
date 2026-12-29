@@ -8,6 +8,6 @@
   video: "videos/simpson.mp4"
   duration: "04:04"
 
-- title: "从生成到推断"
+- title: "统计建模中的第一性原理"
   video: "videos/parameter-recovery.mp4"
   duration: "02:49"
