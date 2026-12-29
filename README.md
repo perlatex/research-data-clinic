@@ -6,6 +6,14 @@
 
 ## 更新网站
 
-在 `main` 上编辑，运行 `quarto preview` 本地预览。确认无误并提交源码后，在项目根目录运行 `make publish`。
+在 `main` 分支修改内容，运行 `quarto preview` 本地预览。确认无误后，在项目根目录依次执行以下三条命令。
+
+```bash
+git add .
+git commit -m "更新讲座名称"
+make publish
+```
+
+将“更新讲座名称”换成本次修改的简短说明。如果已经提交了全部修改，直接运行 `make publish` 即可。
 
 发布命令会渲染网站，核对视频和图片原件，推送 `main`，再用 Quarto 将网页发布到 `gh-pages`。GitHub Pages 会自动部署该分支。单独推送 `main` 只更新源码。
