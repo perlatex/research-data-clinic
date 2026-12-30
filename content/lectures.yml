@@ -11,3 +11,9 @@
 - title: "统计建模中的第一性原理"
   video: "videos/parameter-recovery.mp4"
   duration: "02:49"
+
+
+- title: "从论文复现到透明建模"
+  video: "videos/Thailand_R_Stan.mp4"
+  duration: "02:06"
+  
